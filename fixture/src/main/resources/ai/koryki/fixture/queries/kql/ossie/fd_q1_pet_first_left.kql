@@ -1,0 +1,5 @@
+// Q1, the pets written first, the owners linked optionally: the filter on e.job is on the optional side and goes into ON.
+// Ossie P and N: 3 / 8.
+FIND pet p, p VIA same_owner + emp e
+FILTER e.job = 'MANAGER'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

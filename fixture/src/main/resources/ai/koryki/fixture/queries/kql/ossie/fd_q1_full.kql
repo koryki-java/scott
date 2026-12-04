@@ -1,0 +1,4 @@
+// Q1 with a FULL link: the filter is on the second side, so it goes into ON.
+FIND pet p, p VIA same_owner FULL emp e
+FILTER e.job = 'MANAGER'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

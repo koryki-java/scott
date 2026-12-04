@@ -1,0 +1,3 @@
+// Q4 with an inner link: the null row goes, the rows add up to 6 owners... (5 owners; JONES twice).
+FIND emp e, e VIA same_owner pet p
+FETCH p.species ASC, agg(e.emp_count) empcount

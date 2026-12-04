@@ -1,0 +1,4 @@
+// Q1 with an inner link: only managers that own a pet, only pets that have an owner. No Ossie model gives this.
+FIND emp e, e VIA same_owner pet p
+FILTER e.job = 'MANAGER'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

@@ -1,0 +1,6 @@
+// Q2: filter on pet. "How many pets are cats, and how many employees own them?"
+// Ossie models: B and P give 3 / 4, E and N give 14 / 4.
+// KQL: emp first, pets optional: the filter on p.species is on the optional side and goes into ON, so every employee stays (E, N: 14 / 4).
+FIND emp e, e VIA same_owner + pet p
+FILTER p.species = 'CAT'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

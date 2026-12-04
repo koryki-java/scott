@@ -26,6 +26,15 @@ scripts of a checkout of apache/ossie (`-Dossie.root=...`; no database is needed
 the script lacks.
 `./gradlew :fixture:test` here checks the corpus alone.
 
+## Queries from discussions on the Ossie list
+
+`queries/kql/ossie/` is a second schema of the corpus, with goldens under `expected/*/ossie/`: queries that belong to a
+discussion on the Apache Ossie mailing list, not to a case of its suite. `fd_q1` to `fd_q4` are the questions of Julian
+Hyde's `filter_direction` experiment (2026-11-28, EMP and PET), each written with the join that gives the rows of one
+of his models B, E, P and N. `FilterDirectionCasesTest` of [koryki-java/measures](https://github.com/koryki-java/measures)
+compares them with his tables: they agree wherever one query can say it, and the cases it cannot (Q1 under P and N,
+where each measure has a domain of its own) are the `rooted()` domain of the measures project, `RootedDomainTest`.
+
 ## Status against Ossie's suite
 
 All 35 of its cases are translated (Ossie main, 2026-11-28), with the 8 further queries that b05, b08 and b09 to b13 hold since the scripts

@@ -1,0 +1,4 @@
+// Q2 with an inner link: the owners of cats (3), the cats (4).
+FIND emp e, e VIA same_owner pet p
+FILTER p.species = 'CAT'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount
