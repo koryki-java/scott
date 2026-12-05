@@ -1,0 +1,5 @@
+// Q4: an emp measure grouped by a pet column. "How many employees for each pet species?"
+// Ossie B and P: CAT 3, DOG 2, HAMSTER 1, null 9 (the nine employees with no pet; the rows add up to 15, JONES has a cat and a dog).
+// KQL: employees first, pets optional.
+FIND emp e, e VIA same_owner + pet p
+FETCH p.species ASC, agg(e.emp_count) empcount

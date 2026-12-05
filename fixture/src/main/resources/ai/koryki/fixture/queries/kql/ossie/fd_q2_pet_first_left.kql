@@ -1,0 +1,4 @@
+// Q2, pets first, owners optional: the filter is on the first side and stays in WHERE (B, P: 3 / 4). JONES has two cats and counts once.
+FIND pet p, p VIA same_owner + emp e
+FILTER p.species = 'CAT'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

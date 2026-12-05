@@ -1,0 +1,4 @@
+// Q3, Ossie P and N: 8 in every group. The filter does not propagate, so every pet is counted in every group.
+// KQL: CROSS pairs each pet with each employee; each pet is counted once per job.
+FIND pet p, p CROSS emp e
+FETCH e.job ASC, agg(p.pet_count) petcount

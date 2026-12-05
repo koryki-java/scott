@@ -1,0 +1,16 @@
+WITH
+aggd1 AS (
+ FIND emp e, e VIA same_owner + pet p
+ FILTER e.job = 'MANAGER'
+ FETCH DISTINCT e.empno i1),
+aggm1 AS (FIND aggd1 x FETCH count(x.i1) v1),
+aggd2 AS (
+ FIND emp e, e VIA same_owner + pet p
+ FILTER e.job = 'MANAGER'
+ FETCH DISTINCT p.pname i1),
+aggm2 AS (FIND aggd2 x FETCH count(x.i1) v2),
+aggu AS (FIND aggm1 a FETCH a.v1 v1, to_integer(NULL) v2
+ UNIONALL
+ FIND aggm2 a FETCH to_integer(NULL) v1, a.v2 v2)
+FIND aggu t
+ FETCH max(t.v1) empcount, max(t.v2) petcount

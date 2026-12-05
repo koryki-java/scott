@@ -1,0 +1,5 @@
+// Q3: a pet measure grouped by an emp column. "How many pets for each job type?"
+// Ossie B and E: ANALYST 2, CLERK 1, MANAGER 3, SALESMAN 1, null 1 (TRAMP has no owner; PRESIDENT has no pet and does not appear).
+// KQL: pets first, owners optional.
+FIND pet p, p VIA same_owner + emp e
+FETCH e.job ASC, agg(p.pet_count) petcount

@@ -1,0 +1,7 @@
+// Filter direction (Ossie dev thread, Julian Hyde, 2026-11-28). Q1: filter on emp.
+// "How many employees are managers, and how many pets do they have?"
+// Ossie models: B and E give 3 / 3, P and N give 3 / 8.
+// KQL: emp is written first, the pets are linked optionally; the filter is on the first side and stays in WHERE.
+FIND emp e, e VIA same_owner + pet p
+FILTER e.job = 'MANAGER'
+FETCH agg(e.emp_count) empcount, agg(p.pet_count) petcount

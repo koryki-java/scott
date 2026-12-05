@@ -1,0 +1,4 @@
+// Q4, Ossie E and N: 14 in every group, no null row.
+// KQL: CROSS pairs each employee with each pet; each employee is counted once per species.
+FIND emp e, e CROSS pet p
+FETCH p.species ASC, agg(e.emp_count) empcount

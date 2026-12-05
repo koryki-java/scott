@@ -1,0 +1,7 @@
+WITH
+aggd1 AS (
+ FIND emp e, e VIA same_owner pet p
+ FETCH DISTINCT e.empno i1, p.species k1),
+aggm1 AS (FIND aggd1 x FETCH x.k1 k1, count() v1)
+FIND aggm1 t
+ FETCH t.k1 species ASC, max(t.v1) empcount

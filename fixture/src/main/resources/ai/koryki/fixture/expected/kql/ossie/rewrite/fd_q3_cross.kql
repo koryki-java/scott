@@ -1,0 +1,7 @@
+WITH
+aggd1 AS (
+ FIND pet p, p CROSS emp e
+ FETCH DISTINCT p.pname i1, e.job k1),
+aggm1 AS (FIND aggd1 x FETCH x.k1 k1, count() v1)
+FIND aggm1 t
+ FETCH t.k1 job ASC, max(t.v1) petcount
