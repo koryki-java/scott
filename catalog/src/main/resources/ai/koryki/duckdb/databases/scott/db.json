@@ -75,8 +75,7 @@
           },
           "name": "ename",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -87,8 +86,7 @@
           },
           "name": "job",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 2
+          "nullable": false
         },
         {
           "concept": {
@@ -99,8 +97,7 @@
           },
           "name": "sal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 3
+          "nullable": false
         },
         {
           "concept": {
@@ -111,8 +108,7 @@
           },
           "name": "comm",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 4
+          "nullable": false
         }
       ],
       "comment": "A bonus of an employee.",
@@ -132,8 +128,7 @@
           },
           "name": "deptno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -144,8 +139,7 @@
           },
           "name": "dname",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -156,8 +150,7 @@
           },
           "name": "loc",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A department.",
@@ -177,8 +170,7 @@
           },
           "name": "empno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -189,8 +181,7 @@
           },
           "name": "ename",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -201,8 +192,7 @@
           },
           "name": "job",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -213,8 +203,7 @@
           },
           "name": "mgr",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -225,8 +214,7 @@
           },
           "name": "hiredate",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -237,8 +225,7 @@
           },
           "name": "sal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -249,8 +236,7 @@
           },
           "name": "comm",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -261,8 +247,7 @@
           },
           "name": "deptno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "An employee.",
@@ -282,8 +267,7 @@
           },
           "name": "pname",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -294,8 +278,7 @@
           },
           "name": "empno",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -306,8 +289,7 @@
           },
           "name": "species",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -318,8 +300,7 @@
           },
           "name": "age",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A pet of an employee.",
@@ -339,8 +320,7 @@
           },
           "name": "grade",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -351,8 +331,7 @@
           },
           "name": "losal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -363,8 +342,7 @@
           },
           "name": "hisal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A salary grade.",
