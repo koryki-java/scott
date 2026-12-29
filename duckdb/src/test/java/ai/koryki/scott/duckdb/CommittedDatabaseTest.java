@@ -10,7 +10,6 @@ import java.sql.Statement;
 import java.util.Properties;
 import org.junit.jupiter.api.Test;
 
-/** The committed scottdb.duckdb holds the three SCOTT tables with Ossie's rows. */
 class CommittedDatabaseTest {
 
     private static final Path DATABASE =
