@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Added
+
+- Each table in `db.json` states its key as `primaryKey`, a list of columns. `pkPos` stays at the columns and says the
+  same, for a koryki-core that does not know `primaryKey` yet.
+
 ## [0.5.1] - 2026-12-05
 
 ### Added
