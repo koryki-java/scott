@@ -75,8 +75,7 @@
           },
           "name": "ename",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -87,8 +86,7 @@
           },
           "name": "job",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 2
+          "nullable": false
         },
         {
           "concept": {
@@ -99,8 +97,7 @@
           },
           "name": "sal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 3
+          "nullable": false
         },
         {
           "concept": {
@@ -111,14 +108,14 @@
           },
           "name": "comm",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 4
+          "nullable": false
         }
       ],
       "comment": "A bonus of an employee.",
       "description": "Bonus of an employee: three rows, two for JONES and one for KING. The table has no key in the database, but each row is distinct, so all four columns identify it, as the Ossie model declares.",
       "label": "bonus",
-      "name": "bonus"
+      "name": "bonus",
+      "primaryKey": ["ename", "job", "sal", "comm"]
     },
     {
       "columns": [
@@ -131,8 +128,7 @@
           },
           "name": "deptno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -143,8 +139,7 @@
           },
           "name": "dname",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -155,14 +150,14 @@
           },
           "name": "loc",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A department.",
       "description": "Department of the company; the four rows of the SCOTT sample.",
       "label": "dept",
-      "name": "dept"
+      "name": "dept",
+      "primaryKey": ["deptno"]
     },
     {
       "columns": [
@@ -175,8 +170,7 @@
           },
           "name": "empno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -187,8 +181,7 @@
           },
           "name": "ename",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -199,8 +192,7 @@
           },
           "name": "job",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -211,8 +203,7 @@
           },
           "name": "mgr",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -223,8 +214,7 @@
           },
           "name": "hiredate",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -235,8 +225,7 @@
           },
           "name": "sal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -247,8 +236,7 @@
           },
           "name": "comm",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -259,14 +247,14 @@
           },
           "name": "deptno",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "An employee.",
       "description": "Employee of the company, with manager and department.",
       "label": "emp",
-      "name": "emp"
+      "name": "emp",
+      "primaryKey": ["empno"]
     },
     {
       "columns": [
@@ -279,8 +267,7 @@
           },
           "name": "pname",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -291,8 +278,7 @@
           },
           "name": "empno",
           "namePos": 0,
-          "nullable": true,
-          "pkPos": 0
+          "nullable": true
         },
         {
           "concept": {
@@ -303,8 +289,7 @@
           },
           "name": "species",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -315,14 +300,14 @@
           },
           "name": "age",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A pet of an employee.",
       "description": "Pet of an employee, with species and age; eight rows, one of them without an owner.",
       "label": "pet",
-      "name": "pet"
+      "name": "pet",
+      "primaryKey": ["pname"]
     },
     {
       "columns": [
@@ -335,8 +320,7 @@
           },
           "name": "grade",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 1
+          "nullable": false
         },
         {
           "concept": {
@@ -347,8 +331,7 @@
           },
           "name": "losal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         },
         {
           "concept": {
@@ -359,14 +342,14 @@
           },
           "name": "hisal",
           "namePos": 0,
-          "nullable": false,
-          "pkPos": 0
+          "nullable": false
         }
       ],
       "comment": "A salary grade.",
       "description": "Salary range of a grade. It is joined to emp by a range (sal between losal and hisal), not by a key, so it has no relation.",
       "label": "salgrade",
-      "name": "salgrade"
+      "name": "salgrade",
+      "primaryKey": ["grade"]
     }
   ]
 }

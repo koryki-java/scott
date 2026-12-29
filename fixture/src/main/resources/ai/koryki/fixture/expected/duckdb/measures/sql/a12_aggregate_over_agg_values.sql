@@ -29,8 +29,6 @@ GROUP BY
  , avg(CAST(x.deptsal AS DOUBLE)) AS amount
  FROM
   d x
- GROUP BY
-   'avg payroll per dept'
 UNION ALL
  SELECT
    t.k1 AS metric

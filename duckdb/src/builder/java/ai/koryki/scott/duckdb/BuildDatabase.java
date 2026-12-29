@@ -19,7 +19,6 @@ public final class BuildDatabase {
 
     private BuildDatabase() {}
 
-    /** {@code <database file>} */
     public static void main(String[] args) throws IOException, SQLException {
         if (args.length != 1) {
             throw new IllegalArgumentException("usage: BuildDatabase <database file>");
