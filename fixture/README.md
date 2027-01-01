@@ -20,10 +20,7 @@ expected/duckdb/measures/sql/<query>.sql         the SQL on DuckDB
 
 The goldens are written and checked by `ai.koryki.measure.generator.scott.AggRewriterFixturesTest` of
 [koryki-java/measure](https://github.com/koryki-java/measure) (`./gradlew scottTest`; `-Dfixtures.write=true` writes
-them). The same task runs `ai.koryki.measure.generator.ossie.OssieCasesTest`, which compares the rows with the expected table of each query in the `.ost`
-scripts of a checkout of apache/ossie (`-Dossie.root=...`; no database is needed, the tables are in the scripts) and writes
-`build/ossie-status.md`. A query of Ossie's suite with no translation fails the test, and so does a translation of a query
-the script lacks.
+them). They hold the results to what they were; no test compares them with a checkout of apache/ossie.
 `./gradlew :fixture:test` here checks the corpus alone.
 
 ## Queries from discussions on the Ossie list
@@ -33,11 +30,11 @@ discussion on the Apache Ossie mailing list, not to a case of its suite. `fd_q1`
 Hyde's `filter_direction` experiment (2026-11-28, EMP and PET), each written with the join that gives the rows of one
 of his models B, E, P and N. `ai.koryki.measure.generator.ossie.FilterDirectionCasesTest` of [koryki-java/measure](https://github.com/koryki-java/measure)
 compares them with his tables: they agree wherever one query can say it, and the cases it cannot (Q1 under P and N,
-where each measure has a domain of its own) are the `rooted()` domain of the measures project, `RootedDomainTest`.
+where each measure has a domain of its own) are the `rooted()` domain of the measure project, `RootedDomainTest`.
 
 ## Status against Ossie's suite
 
-All 35 of its cases are translated (Ossie main, 2026-11-28), with the 8 further queries that b05, b08 and b09 to b13 hold since the scripts
+Last compared with Ossie's scripts on 2026-11-28; no test does that comparison any more. All 35 of its cases are translated (Ossie main, 2026-11-28), with the 8 further queries that b05, b08 and b09 to b13 hold since the scripts
 replaced the old cases (Ossie 2026-11-21): 43 queries, and the rows of all 43 equal the expected tables of the `.ost`
 scripts (numbers compared at two decimals, the precision of the CSV golden; rows as a multiset). The further queries
 read `pet` and `bonus`, which the SCOTT data of Ossie has had since then.
@@ -56,6 +53,6 @@ read `pet` and `bonus`, which the SCOTT data of Ossie has had since then.
 | b06, b07 | equal: the range join is a relationship of the catalog (`fk_emp_salgrade`, `condition: start.sal BETWEEN end.losal AND end.hisal`, link `same_grade`), so the query is `e VIA same_grade salgrade s` |
 | b12, b13 | equal: `e VIA same_manager FULL emp m` and `e CROSS emp m`. A FULL join pads both sides, so the rewriter writes `count()` as `count(x.i1)` as for `+` |
 
-What equal means, and does not: koryki's KQL, rewritten by the measures project, gives the rows Ossie's reference SQL
+What equal means, and does not: koryki's KQL, rewritten by the measure project, gave the rows Ossie's reference SQL
 gives, on the same data. It is not that Ossie's SQL is accepted: the cases are rewritten into KQL by hand, and the
 measures are written by hand until a converter exists.
