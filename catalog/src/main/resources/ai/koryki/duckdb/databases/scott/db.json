@@ -150,6 +150,7 @@
       "description": "Department of the company; the four rows of the SCOTT sample.",
       "label": "dept",
       "name": "dept",
+      "nameColumns": ["dname"],
       "primaryKey": ["deptno"]
     },
     {
@@ -239,6 +240,7 @@
       "description": "Employee of the company, with manager and department.",
       "label": "emp",
       "name": "emp",
+      "nameColumns": ["ename"],
       "primaryKey": ["empno"]
     },
     {
@@ -288,6 +290,7 @@
       "description": "Pet of an employee, with species and age; eight rows, one of them without an owner.",
       "label": "pet",
       "name": "pet",
+      "nameColumns": ["pname"],
       "primaryKey": ["pname"]
     },
     {
