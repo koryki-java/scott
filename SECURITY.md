@@ -68,8 +68,7 @@ in the build and release process that could let someone alter a published artifa
   GitHub secrets used only by the release workflow, which pull requests do not trigger.
 - **Least privilege.** All workflows run with a read-only repository token.
 - **Pinned build tool.** The Gradle wrapper pins the distribution's SHA-256, so a tampered Gradle
-  download is refused, and every workflow checks `gradle-wrapper.jar` against Gradle's published
-  checksums before running it.
+  download is refused.
 - **Maintained dependencies.** Dependabot proposes updates for Gradle dependencies and GitHub Actions
   weekly.
 - **Secrets kept out of the repository.** Three checks, in the order they catch something: the
