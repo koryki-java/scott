@@ -74,7 +74,6 @@
             "typeFamily": "TEXT"
           },
           "name": "ename",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -85,7 +84,6 @@
             "typeFamily": "TEXT"
           },
           "name": "job",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -96,7 +94,6 @@
             "typeFamily": "DECIMAL"
           },
           "name": "sal",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -107,7 +104,6 @@
             "typeFamily": "DECIMAL"
           },
           "name": "comm",
-          "namePos": 0,
           "nullable": false
         }
       ],
@@ -127,7 +123,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "deptno",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -138,7 +133,6 @@
             "typeFamily": "TEXT"
           },
           "name": "dname",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -149,7 +143,6 @@
             "typeFamily": "TEXT"
           },
           "name": "loc",
-          "namePos": 0,
           "nullable": false
         }
       ],
@@ -157,6 +150,7 @@
       "description": "Department of the company; the four rows of the SCOTT sample.",
       "label": "dept",
       "name": "dept",
+      "nameColumns": ["dname"],
       "primaryKey": ["deptno"]
     },
     {
@@ -169,7 +163,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "empno",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -180,7 +173,6 @@
             "typeFamily": "TEXT"
           },
           "name": "ename",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -191,7 +183,6 @@
             "typeFamily": "TEXT"
           },
           "name": "job",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -202,7 +193,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "mgr",
-          "namePos": 0,
           "nullable": true
         },
         {
@@ -213,7 +203,6 @@
             "typeFamily": "DATE"
           },
           "name": "hiredate",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -224,7 +213,6 @@
             "typeFamily": "DECIMAL"
           },
           "name": "sal",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -235,7 +223,6 @@
             "typeFamily": "DECIMAL"
           },
           "name": "comm",
-          "namePos": 0,
           "nullable": true
         },
         {
@@ -246,7 +233,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "deptno",
-          "namePos": 0,
           "nullable": false
         }
       ],
@@ -254,6 +240,7 @@
       "description": "Employee of the company, with manager and department.",
       "label": "emp",
       "name": "emp",
+      "nameColumns": ["ename"],
       "primaryKey": ["empno"]
     },
     {
@@ -266,7 +253,6 @@
             "typeFamily": "TEXT"
           },
           "name": "pname",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -277,7 +263,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "empno",
-          "namePos": 0,
           "nullable": true
         },
         {
@@ -288,7 +273,6 @@
             "typeFamily": "TEXT"
           },
           "name": "species",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -299,7 +283,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "age",
-          "namePos": 0,
           "nullable": false
         }
       ],
@@ -307,6 +290,7 @@
       "description": "Pet of an employee, with species and age; eight rows, one of them without an owner.",
       "label": "pet",
       "name": "pet",
+      "nameColumns": ["pname"],
       "primaryKey": ["pname"]
     },
     {
@@ -319,7 +303,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "grade",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -330,7 +313,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "losal",
-          "namePos": 0,
           "nullable": false
         },
         {
@@ -341,7 +323,6 @@
             "typeFamily": "INTEGER"
           },
           "name": "hisal",
-          "namePos": 0,
           "nullable": false
         }
       ],
